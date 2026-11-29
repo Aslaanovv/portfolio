@@ -70,6 +70,10 @@ const CV = {
     })),
   work: [
     {
+      name: 'Top Beauty Academy',
+      summary: 'Arabic-first, TVTC-accredited academy platform in Riyadh — bilingual site and inquiry pipeline',
+    },
+    {
       name: 'Yuchiie',
       summary: 'editorial Shopify theme and storefront for a fashion label (yuchiie.myshopify.com)',
     },
@@ -288,7 +292,7 @@ for (const job of CV.experience) {
   }
 
   draw(job.dates, { x: MARGIN + CONTENT_WIDTH - datesWidth, size: 8.5, color: COLOR.muted });
-  state.y -= 11.2;
+  state.y -= 10.8;
   paragraph(job.summary, { size: 8.8, color: COLOR.body, gap: 0 });
   state.y -= 1.5;
 }
@@ -308,12 +312,12 @@ for (const project of CV.work) {
     font: regular,
     color: COLOR.body,
   });
-  state.y -= 12.2;
+  state.y -= 11.2;
   for (const extra of lines.slice(1)) {
     draw(extra, { x: MARGIN + indent, size: 9, color: COLOR.body });
-    state.y -= 12;
+    state.y -= 11;
   }
-  state.y -= 1;
+  state.y -= 0.5;
 }
 
 // ---------------------------------------------------------------- toolkit
