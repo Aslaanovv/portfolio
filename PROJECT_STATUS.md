@@ -78,6 +78,9 @@
 - [x] Related projects section
 
 **Premium Case Studies Implemented:**
+- [x] **Top Beauty Academy** — Bilingual AR/EN academy platform (`/projects/top-beauty-academy`):
+  cinematic hero, interactive language specimen, four tracks, December program,
+  trainer dossiers, inquiry pipeline, design system, build log (38 commits / 8 days)
 - [x] **Malmoum V1** — Full-bleed hero video, editorial sections, ecosystem diagrams
 - [x] **La Camille** — Luxury e-commerce case study with hero video
 - [x] **Rabtek Integrated Solutions** — Technical sales to product decisions case study
@@ -245,6 +248,20 @@ transition={{ duration: 0.6 }}
 - [x] Create sitemap.xml (corrected to /projects routes)
 - [x] Add robots.txt
 - [x] Contact form backend (EmailJS, verified end-to-end 2026-10-04)
+
+### Session Log — 2026-11-27 (2)
+
+- **Top Beauty Academy case study shipped** as the newest entry in
+  `src/data/works.ts` (index 0), so it drives the featured "Latest case study"
+  slot on the homepage. Bespoke page at
+  `src/pages/case-studies/TopBeautyCaseStudy.tsx` — 12 numbered sections,
+  interactive AR/EN specimen, real academy facts only (TVTC + 4 international
+  certificates, 792 graduates, 4 tracks, 9 December offerings, 2 packages)
+- **Assets localised**: hero, four track photos, six trainer portraits and a
+  composed 16:10 card were converted to webp under `public/projects/top-beauty/`
+  from the client repo — nothing hotlinked from the live site
+- **Design tokens**: `plum` / `gold` accents added to `tailwind.config.js` and
+  `index.css`; Cairo, Amiri and Playfair loaded for Arabic and English specimens
 
 ### Session Log — 2026-11-27
 
