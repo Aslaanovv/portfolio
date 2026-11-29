@@ -36,7 +36,7 @@ export function Navbar() {
         className={cn(
           "fixed top-0 inset-x-0 z-50 transition-all duration-300",
           isScrolled
-            ? "bg-background/80 backdrop-blur-md border-b border-border shadow-sm py-4"
+            ? "bg-background/95 backdrop-blur-xl border-b border-border shadow-sm py-4"
             : "bg-transparent py-6"
         )}
         data-testid="navbar"
