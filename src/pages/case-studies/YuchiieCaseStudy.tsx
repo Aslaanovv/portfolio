@@ -1,5 +1,4 @@
-import { Link } from 'wouter';
-import { ArrowLeft, ArrowUpRight, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, ExternalLink } from 'lucide-react';
 import { NextProject } from '@/components/case-study/NextProject';
 import type { Work } from '@/types/work';
 
@@ -26,7 +25,6 @@ export function YuchiieCaseStudy({ work, nextWork }: { work: Work; nextWork: Wor
   return <>
     <article className="max-w-7xl mx-auto px-4 md:px-8">
       <header className="max-w-5xl mx-auto mb-12 md:mb-20">
-        <Link href="/projects" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-10"><ArrowLeft size={16} /> All projects</Link>
         <p className={`${label} mb-5`}>YUCHIIE / CUSTOM SHOPIFY THEME / 2026</p>
         <h1 className="text-5xl sm:text-6xl md:text-8xl font-display font-bold tracking-tight leading-[1.05] mb-8">Fashion first.<br /><span className={accent}>Commerce underneath.</span></h1>
         <p className="max-w-2xl text-lg md:text-xl text-muted-foreground leading-relaxed">An original Shopify theme for Yuchiie. Campaign-scale imagery, a cinematic first impression, and a complete shopping journey—without making the interface the main event.</p>
