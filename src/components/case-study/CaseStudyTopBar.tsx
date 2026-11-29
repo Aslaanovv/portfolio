@@ -13,7 +13,7 @@ interface CaseStudyTopBarProps {
  */
 export function CaseStudyTopBar({ title, liveUrl }: CaseStudyTopBarProps) {
   return (
-    <div className="w-full border-b border-border/40 bg-background/80 backdrop-blur">
+    <div className="sticky top-[80px] z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur-md md:top-[88px]">
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-3 md:px-8">
         <Link
           href="/projects"
