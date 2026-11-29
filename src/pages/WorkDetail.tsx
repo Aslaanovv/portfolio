@@ -9,6 +9,7 @@ import { RabtekCaseStudy } from "@/pages/works/RabtekCaseStudy";
 import { EhtwaaCaseStudy } from "@/pages/case-studies/EhtwaaCaseStudy";
 import { ZeroGuiltCaseStudy } from "@/pages/case-studies/ZeroGuiltCaseStudy";
 import { YuchiieCaseStudy } from "@/pages/case-studies/YuchiieCaseStudy";
+import { TopBeautyCaseStudy } from "@/pages/case-studies/TopBeautyCaseStudy";
 import { ArrowUpRight, ExternalLink } from "lucide-react";
 
 export default function WorkDetail() {
@@ -41,6 +42,7 @@ export default function WorkDetail() {
   const isRabtek = currentSlug === "rabtek-website";
   const isEhtwaa = currentSlug === "ehtwaa";
   const isZeroGuilt = currentSlug === "zero-guilt";
+  const isTopBeauty = currentSlug === "top-beauty-academy";
 
   let gallery: string[] = [];
   if (isMalmoum) gallery = malmoumGallery;
@@ -52,7 +54,9 @@ export default function WorkDetail() {
     <>
       <Seo title={`${work.title} | Projects`} description={work.description1} />
 
-      {currentSlug === "yuchiie" ? (
+      {isTopBeauty ? (
+        <TopBeautyCaseStudy work={work} nextWork={nextWork} />
+      ) : currentSlug === "yuchiie" ? (
         <YuchiieCaseStudy work={work} nextWork={nextWork} />
       ) : isMalmoum ? (
         <MalmoumV1CaseStudy work={work} nextWork={nextWork} gallery={gallery} />

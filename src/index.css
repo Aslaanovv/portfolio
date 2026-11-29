@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&family=Amiri:wght@400;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -51,6 +51,13 @@
   /* Pink accent for Ehtwaa case study */
   --pink: 340 89% 57%;
   --pink-foreground: 0 0% 100%;
+
+  /* Plum + gold accent for Top Beauty Academy case study */
+  --plum: 301 61% 30%;
+  --plum-soft: 301 46% 70%;
+  --plum-foreground: 0 0% 100%;
+  --gold: 34 40% 62%;
+  --gold-foreground: 0 0% 12%;
 
   --sidebar: 0 0% 9%;
   --sidebar-foreground: 45 29% 96%;

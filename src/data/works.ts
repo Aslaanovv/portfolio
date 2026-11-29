@@ -1,5 +1,20 @@
 export const works = [
   {
+    slug: "top-beauty-academy",
+    category: "BILINGUAL PLATFORM • AR/EN • DESIGN & DEVELOPMENT",
+    title: "Top Beauty Academy",
+    image: "/projects/top-beauty/card.webp",
+    client: "Top Beauty Academy (توب بيوتي) — Riyadh",
+    year: "2026",
+    services: "PRODUCT DESIGN • BILINGUAL DESIGN SYSTEM • REACT + TYPESCRIPT • LEAD PIPELINE",
+    description1: "An Arabic-first, TVTC-accredited academy platform for beauty training in Riyadh — ten pages, four career tracks, international trainer dossiers, and an inquiry pipeline that converts without publishing a single course price.",
+    description2: "Designed and engineered end to end across eight days and 38 commits: a bilingual design system, a 1,700-line content model that feeds every page, and a production deployment hardened for both Vercel and cPanel hosting.",
+    about: "Top Beauty Academy (توب بيوتي) trains women in Riyadh for professional careers in beauty — makeup, hairstyling, skincare and non-surgical aesthetics, spa and nail care. The academy is accredited by Saudi Arabia's Technical and Vocational Training Corporation (TVTC) and awards four international certificates alongside it, with more than 792 certified graduates, international trainers from East Asia and Europe, and a 2026 championship with a car as first prize.",
+    paragraph1: "The site had to do something harder than look luxurious: it had to make an unfamiliar academy feel credible in seconds, in Arabic first, to women comparing it against established competitors. Accreditation, trainer credentials, dated December offerings, and a transparent package breakdown were designed as trust objects rather than decoration — every claim on the page is traceable to a real certificate, a real price, or a real trainer dossier.",
+    paragraph2: "The commercial model is inquiry-led, so no course price is published for dated offerings. Instead the interface routes intent: every course card, package and CTA opens a consultation modal that classifies the inquiry, writes it to a Google Sheet, and hands the visitor a fully prefilled WhatsApp message. The whole experience is built on one bilingual data module, so Arabic and English never drift apart.",
+    liveUrl: "https://top-beauty-academy.vercel.app/"
+  },
+  {
     slug: "yuchiie",
     category: "E-COMMERCE • SHOPIFY • WEB DESIGN & DEVELOPMENT",
     title: "Yuchiie",

@@ -81,6 +81,15 @@ export default {
           DEFAULT: 'hsl(var(--pink))',
           foreground: 'hsl(var(--pink-foreground))',
         },
+        plum: {
+          DEFAULT: 'hsl(var(--plum))',
+          soft: 'hsl(var(--plum-soft))',
+          foreground: 'hsl(var(--plum-foreground))',
+        },
+        gold: {
+          DEFAULT: 'hsl(var(--gold))',
+          foreground: 'hsl(var(--gold-foreground))',
+        },
       },
       borderRadius: {
         sm: 'calc(var(--radius) - 4px)',
