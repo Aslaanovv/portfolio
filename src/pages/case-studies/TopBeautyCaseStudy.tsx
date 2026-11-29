@@ -59,6 +59,14 @@ export function TopBeautyCaseStudy({ work, nextWork }: TopBeautyCaseStudyProps) 
   }, []);
 
   const [locale, setLocale] = useState<"ar" | "en">("ar");
+  const [showLivePill, setShowLivePill] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowLivePill(window.scrollY > 420);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const tracks = [
     {
@@ -934,6 +942,28 @@ export function TopBeautyCaseStudy({ work, nextWork }: TopBeautyCaseStudyProps) 
           </Reveal>
         </div>
       </section>
+
+      {/* Sticky live-site shortcut so the destination is always one tap away */}
+      {work.liveUrl && (
+        <motion.a
+          href={work.liveUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open the live Top Beauty Academy platform"
+          initial={false}
+          animate={{
+            opacity: showLivePill ? 1 : 0,
+            y: showLivePill ? 0 : 16,
+            pointerEvents: showLivePill ? "auto" : "none",
+          }}
+          transition={{ duration: 0.3, ease: "easeOut" }}
+          className="fixed bottom-5 right-4 md:bottom-8 md:right-8 z-40 inline-flex items-center gap-2 rounded-full border border-plum-soft/40 bg-plum/95 px-5 py-3 text-sm font-semibold text-plum-foreground shadow-xl shadow-black/40 backdrop-blur transition-transform hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+        >
+          <ExternalLink className="h-4 w-4" />
+          <span className="hidden sm:inline">Live site</span>
+          <span className="sm:hidden">Live</span>
+        </motion.a>
+      )}
 
       <NextProject slug={nextWork.slug} title={nextWork.title} image={nextWork.image} />
     </div>
