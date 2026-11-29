@@ -916,21 +916,22 @@ export function TopBeautyCaseStudy({ work, nextWork }: TopBeautyCaseStudyProps) 
           </Reveal>
 
           <Reveal className="mt-16">
-            <div className="flex flex-wrap items-center gap-4">
-              {work.liveUrl && (
+            <p className="text-xs text-muted-foreground">
+              Live at{" "}
+              {work.liveUrl ? (
                 <a
                   href={work.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-plum px-6 py-3 text-sm font-semibold text-plum-foreground transition-transform hover:scale-[1.03]"
+                  className="text-foreground/80 underline decoration-border underline-offset-4 transition-colors hover:text-plum-soft"
                 >
-                  <ExternalLink className="h-4 w-4" /> Open the live platform
+                  top-beauty-academy.vercel.app
                 </a>
-              )}
-              <span className="text-xs text-muted-foreground">
-                Production domain: topevents-sa.com · Deployment: top-beauty-academy.vercel.app
-              </span>
-            </div>
+              ) : (
+                "top-beauty-academy.vercel.app"
+              )}{" "}
+              · production domain topevents-sa.com
+            </p>
           </Reveal>
         </div>
       </section>

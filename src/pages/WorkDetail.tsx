@@ -11,7 +11,6 @@ import { ZeroGuiltCaseStudy } from "@/pages/case-studies/ZeroGuiltCaseStudy";
 import { YuchiieCaseStudy } from "@/pages/case-studies/YuchiieCaseStudy";
 import { TopBeautyCaseStudy } from "@/pages/case-studies/TopBeautyCaseStudy";
 import { CaseStudyTopBar } from "@/components/case-study/CaseStudyTopBar";
-import { LiveSitePill } from "@/components/case-study/LiveSitePill";
 import { ArrowUpRight, ExternalLink } from "lucide-react";
 
 export default function WorkDetail() {
@@ -78,7 +77,6 @@ export default function WorkDetail() {
 
       <CtaBanner />
 
-      {work.liveUrl && <LiveSitePill url={work.liveUrl} title={work.title} />}
     </>
   );
 }
