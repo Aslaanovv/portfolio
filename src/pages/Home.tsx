@@ -130,12 +130,12 @@ export default function Home() {
                 >
                   <div aria-hidden="true" className="absolute inset-4 rounded-xl border border-white/[0.06]" />
                   <span aria-hidden="true" className="absolute top-7 left-7 h-px w-8 bg-[#c49a6c]/70" />
-                  <div className="relative flex flex-col items-center justify-center group-hover:scale-[1.03] transition-transform duration-500">
-                    <span className="text-7xl sm:text-8xl text-[#f1e8dc] leading-none" style={{ fontFamily: "'Allura', cursive" }}>
+                  <div className="relative flex flex-col items-center justify-center group-hover:scale-[1.02] transition-transform duration-500">
+                    <span className="text-5xl sm:text-6xl font-normal text-[#f1e8dc] leading-none" style={{ fontFamily: "'Allura', cursive", fontWeight: 400 }}>
                       Aslaan
                     </span>
-                    <svg aria-hidden="true" className="mt-0.5 w-44 h-4 text-[#c49a6c]/80" viewBox="0 0 260 24" fill="none">
-                      <path d="M20 15C61 6 102 6 141 12C174 17 207 17 239 9C229 15 220 19 209 20" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" />
+                    <svg aria-hidden="true" className="mt-0.5 w-36 h-3 text-[#c49a6c]/70" viewBox="0 0 260 24" fill="none">
+                      <path d="M28 15C66 7 104 7 141 12C174 16 204 16 232 10C224 14 216 17 207 19" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" />
                     </svg>
                   </div>
                 </div>
