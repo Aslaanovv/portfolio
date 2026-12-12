@@ -126,16 +126,16 @@ export default function Home() {
                   role="img"
                   aria-label="Aslaan handwritten signature"
                   className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 relative flex items-center justify-center bg-[#121212] border border-white/[0.06]"
-                  style={{ backgroundImage: "radial-gradient(ellipse at center, rgba(255, 138, 0, 0.14), transparent 62%), linear-gradient(145deg, #1c1a18 0%, #101010 70%)" }}
+                  style={{ backgroundImage: "radial-gradient(ellipse at center, rgba(196, 154, 108, 0.1), transparent 66%), linear-gradient(145deg, #1c1b19 0%, #101010 74%)" }}
                 >
                   <div aria-hidden="true" className="absolute inset-4 rounded-xl border border-white/[0.06]" />
-                  <span aria-hidden="true" className="absolute top-7 left-7 h-px w-8 bg-primary/80" />
-                  <div className="relative flex flex-col items-center justify-center group-hover:scale-105 transition-transform duration-500">
-                    <span className="text-7xl sm:text-8xl text-[#f5f0e7] leading-none drop-shadow-[0_2px_16px_rgba(255,138,0,0.16)]" style={{ fontFamily: "'Caveat', cursive" }}>
+                  <span aria-hidden="true" className="absolute top-7 left-7 h-px w-8 bg-[#c49a6c]/70" />
+                  <div className="relative flex flex-col items-center justify-center group-hover:scale-[1.03] transition-transform duration-500">
+                    <span className="text-7xl sm:text-8xl text-[#f1e8dc] leading-none" style={{ fontFamily: "'Allura', cursive" }}>
                       Aslaan
                     </span>
-                    <svg aria-hidden="true" className="mt-1 w-48 h-5 text-primary" viewBox="0 0 260 24" fill="none">
-                      <path d="M8 15C42 3 75 5 110 12C145 19 183 17 225 8C214 14 204 19 191 21" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                    <svg aria-hidden="true" className="mt-0.5 w-44 h-4 text-[#c49a6c]/80" viewBox="0 0 260 24" fill="none">
+                      <path d="M20 15C61 6 102 6 141 12C174 17 207 17 239 9C229 15 220 19 209 20" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" />
                     </svg>
                   </div>
                 </div>
