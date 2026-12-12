@@ -122,8 +122,22 @@ export default function Home() {
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}>
             <Link href="/credentials" className="block group h-full">
               <div className="bg-card p-6 md:p-8 rounded-3xl border border-border hover:shadow-xl hover:border-primary transition-all duration-300 h-full flex flex-col">
-                <div className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 relative">
-                  <img src="/profile.webp" alt="Muhammad Aslaan" className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" width={800} height={600} />
+                <div
+                  role="img"
+                  aria-label="Aslaan handwritten signature"
+                  className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 relative flex items-center justify-center bg-[#121212] border border-white/[0.06]"
+                  style={{ backgroundImage: "radial-gradient(ellipse at center, rgba(255, 138, 0, 0.14), transparent 62%), linear-gradient(145deg, #1c1a18 0%, #101010 70%)" }}
+                >
+                  <div aria-hidden="true" className="absolute inset-4 rounded-xl border border-white/[0.06]" />
+                  <span aria-hidden="true" className="absolute top-7 left-7 h-px w-8 bg-primary/80" />
+                  <div className="relative flex flex-col items-center justify-center group-hover:scale-105 transition-transform duration-500">
+                    <span className="text-7xl sm:text-8xl text-[#f5f0e7] leading-none drop-shadow-[0_2px_16px_rgba(255,138,0,0.16)]" style={{ fontFamily: "'Caveat', cursive" }}>
+                      Aslaan
+                    </span>
+                    <svg aria-hidden="true" className="mt-1 w-48 h-5 text-primary" viewBox="0 0 260 24" fill="none">
+                      <path d="M8 15C42 3 75 5 110 12C145 19 183 17 225 8C214 14 204 19 191 21" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                    </svg>
+                  </div>
                 </div>
                 <div className="mt-auto flex items-end justify-between">
                   <div>
@@ -161,7 +175,7 @@ export default function Home() {
             <Link href="/service" className="block group h-full">
               <div className="bg-card p-6 md:p-8 rounded-3xl border border-border hover:shadow-xl hover:border-primary transition-all duration-300 h-full flex flex-col">
                 <div className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 relative">
-                  <img src="/projects/rabtek/services.webp" alt="Services offered" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width={1600} height={1200} />
+                  <img src="/services-card.jpg" alt="Product dashboard on laptop and mobile beside interface wireframes" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width={1200} height={896} />
                 </div>
                 <div className="mt-auto flex items-end justify-between">
                   <div>
