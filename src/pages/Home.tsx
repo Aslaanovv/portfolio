@@ -124,19 +124,18 @@ export default function Home() {
               <div className="bg-card p-6 md:p-8 rounded-3xl border border-border hover:shadow-xl hover:border-primary transition-all duration-300 h-full flex flex-col">
                 <div
                   role="img"
-                  aria-label="Aslaan handwritten signature"
+                  aria-label="Minimal Aslaan monogram and wordmark"
                   className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 relative flex items-center justify-center bg-[#121212] border border-white/[0.06]"
                   style={{ backgroundImage: "radial-gradient(ellipse at center, rgba(196, 154, 108, 0.1), transparent 66%), linear-gradient(145deg, #1c1b19 0%, #101010 74%)" }}
                 >
                   <div aria-hidden="true" className="absolute inset-4 rounded-xl border border-white/[0.06]" />
                   <span aria-hidden="true" className="absolute top-7 left-7 h-px w-8 bg-[#c49a6c]/70" />
-                  <div className="relative flex flex-col items-center justify-center group-hover:scale-[1.02] transition-transform duration-500">
-                    <span className="text-5xl sm:text-6xl font-normal text-[#f1e8dc] leading-none" style={{ fontFamily: "'Allura', cursive", fontWeight: 400 }}>
-                      Aslaan
-                    </span>
-                    <svg aria-hidden="true" className="mt-0.5 w-36 h-3 text-[#c49a6c]/70" viewBox="0 0 260 24" fill="none">
-                      <path d="M28 15C66 7 104 7 141 12C174 16 204 16 232 10C224 14 216 17 207 19" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" />
+                  <div className="relative flex flex-col items-center justify-center gap-3 group-hover:scale-[1.02] transition-transform duration-500">
+                    <svg aria-hidden="true" className="w-14 h-14 sm:w-16 sm:h-16 text-[#c49a6c]" viewBox="0 0 80 80" fill="none">
+                      <path d="M16 65L40 15L64 65M27 47H53" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
+                    <span className="font-display text-lg sm:text-xl font-normal tracking-[0.24em] text-[#f1e8dc] uppercase">ASLAAN</span>
+                    <span aria-hidden="true" className="h-px w-7 bg-[#c49a6c]/70" />
                   </div>
                 </div>
                 <div className="mt-auto flex items-end justify-between">
