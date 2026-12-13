@@ -35,6 +35,12 @@
       "intro": "Every role moved closer to building digital products end to end.",
       "roles": [
         {
+          "company": "Rabtek Integrated Solutions",
+          "title": "Senior Technical Sales Representative",
+          "period": "Oct 2022 – Jul 2023",
+          "summary": "Odoo web design and implementation — built the Rabtek website on Odoo Website Builder — plus technical pre-sales."
+        },
+        {
           "company": "Property Hills",
           "title": "Property Consultant",
           "period": "Oct 2026 – Present",
@@ -77,12 +83,6 @@
           "title": "Senior UX/UI Designer",
           "period": "Jul 2022 – Jun 2025",
           "summary": "Research, wireframes, UI and prototypes for client and product work, alongside full-time roles."
-        },
-        {
-          "company": "Rabtek Integrated Solutions",
-          "title": "Senior Technical Sales Representative",
-          "period": "Oct 2022 – Jul 2023",
-          "summary": "Odoo web design and implementation — built the Rabtek website on Odoo Website Builder — plus technical pre-sales."
         }
       ]
     }
