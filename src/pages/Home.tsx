@@ -123,28 +123,52 @@ export default function Home() {
             <Link href="/credentials" className="block group h-full">
               <div className="bg-card p-6 md:p-8 rounded-3xl border border-border hover:shadow-xl hover:border-primary transition-all duration-300 h-full flex flex-col">
                 <div
-                  role="img"
-                  aria-label="Aslaan handwritten signature"
+                  aria-hidden="true"
                   className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 relative flex items-center justify-center bg-[#121212] border border-white/[0.06]"
                   style={{ backgroundImage: "radial-gradient(ellipse at center, rgba(196, 154, 108, 0.1), transparent 66%), linear-gradient(145deg, #1c1b19 0%, #101010 74%)" }}
                 >
-                  <div aria-hidden="true" className="absolute inset-4 rounded-xl border border-white/[0.06]" />
-                  <span aria-hidden="true" className="absolute top-7 left-7 h-px w-8 bg-[#c49a6c]/70" />
-                  <div className="relative flex flex-col items-center justify-center group-hover:scale-[1.02] transition-transform duration-500">
-                    <span className="text-6xl sm:text-7xl font-normal text-[#f1e8dc] leading-none" style={{ fontFamily: "'Italianno', cursive", fontWeight: 400 }}>
-                      Aslaan
-                    </span>
-                    <svg aria-hidden="true" className="mt-1 w-32 h-3 text-[#c49a6c]/70" viewBox="0 0 180 12" fill="none">
-                      <path d="M26 7C62 2 109 3 153 6" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" />
-                    </svg>
+                  <div className="absolute inset-4 rounded-xl border border-white/[0.06]" />
+                  <span className="absolute top-7 left-7 h-px w-8 bg-[#c49a6c]/70" />
+                  <div className="relative w-[78%] h-[82%] rounded-lg bg-[#f1eee8] p-4 text-[#211f1c] shadow-xl -rotate-2 group-hover:rotate-0 transition-transform duration-500">
+                    <div className="flex items-start justify-between gap-3">
+                      <div>
+                        <span className="text-[8px] font-semibold uppercase tracking-[0.18em] text-[#8c6748]">Professional Profile</span>
+                        <p className="mt-1 font-display text-sm font-bold leading-tight">Career overview</p>
+                      </div>
+                      <span className="rounded border border-[#c49a6c]/60 px-2 py-1 text-[8px] font-bold uppercase tracking-[0.15em] text-[#8c6748]">CV</span>
+                    </div>
+                    <p className="mt-2 text-[9px] leading-tight text-[#6c6963]">Product Designer &amp; Frontend Engineer</p>
+                    <div className="mt-2 flex items-center gap-2 border-t border-black/10 pt-2">
+                      <span className="font-display text-xl font-bold leading-none text-[#8c6748]">{site.yearsExperience}+</span>
+                      <span className="text-[8px] font-semibold uppercase tracking-[0.16em] text-[#6c6963]">Years of experience</span>
+                    </div>
+                    <div className="mt-2 grid grid-cols-2 gap-3">
+                      <div>
+                        <p className="mb-1 text-[7px] font-bold uppercase tracking-[0.16em] text-[#8c6748]">Career</p>
+                        <span className="mb-1 block h-1 rounded-full bg-black/15" />
+                        <span className="mb-1 block h-1 w-4/5 rounded-full bg-black/10" />
+                        <span className="block h-1 w-3/5 rounded-full bg-black/10" />
+                      </div>
+                      <div>
+                        <p className="mb-1 text-[7px] font-bold uppercase tracking-[0.16em] text-[#8c6748]">Education</p>
+                        <span className="mb-1 block h-1 rounded-full bg-black/15" />
+                        <span className="mb-1 block h-1 w-4/5 rounded-full bg-black/10" />
+                        <span className="block h-1 w-3/5 rounded-full bg-black/10" />
+                      </div>
+                    </div>
+                    <div className="mt-2 flex items-center justify-between border-t border-black/10 pt-2 text-[7px] font-semibold uppercase tracking-[0.14em] text-[#6c6963]">
+                      <span>Work history</span>
+                      <span className="text-[#8c6748]">CV · PDF</span>
+                    </div>
                   </div>
                 </div>
-                <div className="mt-auto flex items-end justify-between">
-                  <div>
-                    <span className="text-xs font-semibold tracking-widest uppercase text-primary mb-2 block">More About Me</span>
-                    <h3 className="text-2xl font-display font-bold">Who's Aslaan?</h3>
+                <div className="mt-auto flex items-end justify-between gap-4">
+                  <div className="min-w-0">
+                    <span className="text-xs font-semibold tracking-widest uppercase text-primary mb-2 block">Career Profile</span>
+                    <h3 className="text-2xl font-display font-bold">CV &amp; Experience</h3>
+                    <p className="mt-2 max-w-xs text-sm leading-relaxed text-muted-foreground">Explore my work history, skills, and education, or download my CV.</p>
                   </div>
-                  <div className="w-10 h-10 rounded-full border border-border flex items-center justify-center group-hover:bg-primary group-hover:border-primary transition-colors">
+                  <div className="w-10 h-10 shrink-0 rounded-full border border-border flex items-center justify-center group-hover:bg-primary group-hover:border-primary transition-colors">
                      <ArrowUpRight aria-hidden="true" className="w-4 h-4 opacity-50 group-hover:opacity-100 transition-all" />
                   </div>
                 </div>
