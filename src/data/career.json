@@ -5,41 +5,10 @@
   "profile": "Product designer and frontend engineer with 10+ years across business development and product work, and founder of Adhere Studio. I take products from strategy and UX research through high-fidelity design to production React and TypeScript — across e-commerce, bilingual Arabic/English platforms, branding and Odoo ERP.",
   "chapters": [
     {
-      "id": "business",
-      "title": "Chapter 01 — Business & Leadership Foundation",
-      "intro": "These years shaped how I think about people, decisions, and value.",
-      "roles": [
-        {
-          "company": "EL Tayeb Real Estate",
-          "title": "Senior Sales",
-          "period": "2016 – 2019",
-          "summary": "Where it started: how customers make decisions and what actually influences their choices."
-        },
-        {
-          "company": "Que Real Estate",
-          "title": "Sales Team Lead",
-          "period": "2019 – 2021",
-          "summary": "Led a sales team, negotiated and closed deals, and planned social campaigns around new inventory."
-        },
-        {
-          "company": "4 Gates Real Estate",
-          "title": "Team Lead",
-          "period": "2021 – 2022",
-          "summary": "Led deals end to end and ran social campaigns — this is also where the company website came to life."
-        }
-      ]
-    },
-    {
       "id": "product",
       "title": "Chapter 02 — Design, Product & Studio",
       "intro": "Every role moved closer to building digital products end to end.",
       "roles": [
-        {
-          "company": "Rabtek Integrated Solutions",
-          "title": "Senior Technical Sales Representative",
-          "period": "Oct 2022 – Jul 2023",
-          "summary": "Odoo web design and implementation — built the Rabtek website on Odoo Website Builder — plus technical pre-sales."
-        },
         {
           "company": "Property Hills",
           "title": "Property Consultant",
@@ -83,6 +52,37 @@
           "title": "Senior UX/UI Designer",
           "period": "Jul 2022 – Jun 2025",
           "summary": "Research, wireframes, UI and prototypes for client and product work, alongside full-time roles."
+        },
+        {
+          "company": "Rabtek Integrated Solutions",
+          "title": "Senior Technical Sales Representative",
+          "period": "Oct 2022 – Jul 2023",
+          "summary": "Odoo web design and implementation — built the Rabtek website on Odoo Website Builder — plus technical pre-sales."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Chapter 01 — Business & Leadership Foundation",
+      "intro": "These years shaped how I think about people, decisions, and value.",
+      "roles": [
+        {
+          "company": "4 Gates Real Estate",
+          "title": "Team Lead",
+          "period": "2021 – 2022",
+          "summary": "Led deals end to end and ran social campaigns — this is also where the company website came to life."
+        },
+        {
+          "company": "Que Real Estate",
+          "title": "Sales Team Lead",
+          "period": "2019 – 2021",
+          "summary": "Led a sales team, negotiated and closed deals, and planned social campaigns around new inventory."
+        },
+        {
+          "company": "EL Tayeb Real Estate",
+          "title": "Senior Sales",
+          "period": "2016 – 2019",
+          "summary": "Where it started: how customers make decisions and what actually influences their choices."
         }
       ]
     }
