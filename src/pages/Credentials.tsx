@@ -9,7 +9,10 @@ import { career } from "@/data/career";
 export default function Credentials() {
   return (
     <>
-      <Seo title="Who's Aslaan?" />
+      <Seo
+        title="CV & Career Experience"
+        description="Explore Muhammad Aslaan's career history, product design experience, education, and skills, or download his CV."
+      />
       <div className="container mx-auto px-4 md:px-8 flex flex-col items-center">
 
         <div className="w-full max-w-5xl mx-auto flex flex-col lg:flex-row gap-8 md:gap-12 mb-16 md:mb-20">
@@ -66,7 +69,7 @@ export default function Credentials() {
 
             {/* About */}
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }}>
-              <h2 className="text-2xl md:text-3xl font-display font-bold uppercase mb-4 md:mb-6 text-primary">About</h2>
+              <h2 className="text-2xl md:text-3xl font-display font-bold uppercase mb-4 md:mb-6 text-primary">Professional Profile</h2>
               <div className="prose prose-base md:prose-lg dark:prose-invert max-w-none text-muted-foreground space-y-4">
                 <p className="text-sm sm:text-base md:text-lg">
                   I didn't start in design. I started in business — watching how companies make decisions, how customers choose, and where value actually comes from.
